@@ -1,0 +1,5 @@
+{
+  "name": "AI Outfit & Scene Transformer",
+  "description": "Transform your outfit and background while preserving your facial features using Gemini AI Nano Banana models.",
+  "requestFramePermissions": []
+}
